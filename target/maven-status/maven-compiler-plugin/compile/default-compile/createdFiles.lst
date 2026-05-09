@@ -1,0 +1,12 @@
+com/example/tasktracker/entity/Task.class
+com/example/tasktracker/dto/UpdateTaskRequest.class
+com/example/tasktracker/dto/TaskResponse.class
+com/example/tasktracker/controller/TaskController.class
+com/example/tasktracker/dto/CreateTaskRequest.class
+com/example/tasktracker/entity/TaskStatus.class
+com/example/tasktracker/exception/TaskNotFoundException.class
+com/example/tasktracker/service/TaskService.class
+com/example/tasktracker/exception/GlobalExceptionHandler.class
+com/example/tasktracker/TaskTrackerApplication.class
+com/example/tasktracker/repository/TaskRepository.class
+com/example/tasktracker/config/WebConfig.class

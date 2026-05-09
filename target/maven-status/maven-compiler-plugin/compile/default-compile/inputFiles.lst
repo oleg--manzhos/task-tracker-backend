@@ -1,0 +1,12 @@
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/TaskTrackerApplication.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/config/WebConfig.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/controller/TaskController.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/dto/CreateTaskRequest.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/dto/TaskResponse.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/dto/UpdateTaskRequest.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/entity/Task.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/entity/TaskStatus.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/exception/GlobalExceptionHandler.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/exception/TaskNotFoundException.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/repository/TaskRepository.java
+/Users/liudmylam/Downloads/task-tracker-backend/src/main/java/com/example/tasktracker/service/TaskService.java
